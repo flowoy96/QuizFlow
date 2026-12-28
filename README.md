@@ -2,25 +2,31 @@
 
 Quizshow für den Familienabend: Ein Fenster zum Moderieren, eines für den Fernseher. Zwei Teams, Punktetafel, Timer, Joker, Finale und ein Editor für eigene Fragen. Zwei Versionen: „Familie“ und „Allgemein“.
 
-## Mit Docker Compose starten
+## Mit Portainer starten
 
-```bash
-git clone https://github.com/flowoy96/QuizFlow.git
+In Portainer: **Stacks → Add stack → Web editor**, das hier einfügen und **Deploy the stack**:
+
+```yaml
+services:
+  quizflow:
+    image: ghcr.io/flowoy96/quizflow:latest
+    pull_policy: always
+    ports:
+      - "${QUIZFLOW_PORT:-8080}:8080"
+    restart: unless-stopped
 ```
 
-```bash
-cd QuizFlow
-```
+Danach läuft die Seite unter `http://<Adresse-des-Servers>:8080`. Für einen anderen Port in Portainer die Umgebungsvariable `QUIZFLOW_PORT` setzen.
+
+Aktualisieren: im Stack **Pull and redeploy** bzw. **Update the stack** mit „Re-pull image“.
+
+Das Image für amd64 und arm64 baut GitHub Actions bei jedem Push.
+
+## Selbst bauen
 
 ```bash
-docker compose up -d --build
+docker build -t ghcr.io/flowoy96/quizflow:latest .
 ```
-
-Danach im Browser <http://localhost:8080> öffnen. Von einem anderen Gerät aus: `http://<Adresse-des-Servers>:8080`.
-
-Anderer Port: `QUIZFLOW_PORT=9000 docker compose up -d`.
-
-Aktualisieren: `git pull`, dann `docker compose up -d --build`.
 
 ## Gut zu wissen
 

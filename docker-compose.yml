@@ -1,7 +1,7 @@
 services:
   quizflow:
-    build: .
-    image: quizflow:latest
+    image: ghcr.io/flowoy96/quizflow:latest
+    pull_policy: always
     ports:
       - "${QUIZFLOW_PORT:-8080}:8080"
     restart: unless-stopped
