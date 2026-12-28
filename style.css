@@ -85,3 +85,12 @@ body.tv { overflow: hidden; }
 @keyframes knall { to { transform: translate(var(--x), var(--y)) rotate(720deg); opacity: 0; } }
 @keyframes plopp { from { transform: scale(.2); } to { transform: scale(1); } }
 @keyframes blende { 0%, 75% { opacity: 1; } 100% { opacity: 0; } }
+
+/* Anmeldung und Einstellungen */
+a { color: #ffd45c; }
+a.knopf { display: inline-block; background: #ffd45c; color: #1a1400; font-weight: 700; text-decoration: none; border-radius: 8px; padding: 10px 18px; }
+code { background: #060b28; padding: 2px 8px; border-radius: 6px; word-break: break-all; }
+.fehler { background: #a8323e; border-radius: 8px; padding: 10px 14px; }
+.konto { display: inline-flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-left: 16px; }
+.konto form { display: inline; }
+.aktionen form { display: inline; }

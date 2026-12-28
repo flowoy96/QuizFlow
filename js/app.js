@@ -1,16 +1,20 @@
 // Moderatorfenster: Spielsteuerung, Editor, Speichern.
-(function () {
+(async function () {
   if (location.hash === '#tv') return;
 
   const S = window.Spiel;
   const app = document.getElementById('app');
-  const lies = (k, sonst) => {
-    try { return JSON.parse(localStorage.getItem('quiz.' + k)) ?? sonst; } catch { return sonst; }
-  };
+  const lies = (k, sonst) => Speicher.lies(k, sonst);
   const merke = (k, v) => {
-    try { localStorage.setItem('quiz.' + k, JSON.stringify(v)); }
+    try { Speicher.merke(k, v); }
     catch { alert('Speichern fehlgeschlagen. Bitte sofort eine Sicherung herunterladen.'); }
   };
+  try {
+    await Speicher.laden();
+  } catch {
+    app.textContent = 'Der Server ist nicht erreichbar. Bitte die Seite neu laden.';
+    return;
+  }
 
   // Neu ins Startpaket gekommene Fragen einmalig ergänzen; Gelöschtes bleibt gelöscht.
   const gespeichert = lies('fragen', null);
@@ -283,7 +287,10 @@
       ${knopf('ansicht:editor', 'Fragen', ansicht === 'editor' ? 'aktiv' : '')}
       ${knopf('tv', 'Fernsehfenster öffnen')}
       ${knopf('stumm', stumm ? '🔇 Ton aus' : '🔊 Ton an')}
-      <span id="tvstatus"></span></header>
+      <span id="tvstatus"></span>
+      ${Speicher.server ? `<span class="konto">${esc(Speicher.ich.name)}
+        ${Speicher.ich.admin ? '<a href="/benutzer">Benutzer</a> <a href="/einstellungen">Einstellungen</a>' : ''}
+        <form method="post" action="/auth/logout"><button>Abmelden</button></form></span>` : ''}</header>
       <main>${ansicht === 'spiel' ? ansichtSpiel() : ansichtEditor()}</main>`;
     status();
     sende();

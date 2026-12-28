@@ -1,7 +1,10 @@
 *
 !Dockerfile
-!nginx.conf
+!package.json
+!package-lock.json
 !index.html
 !style.css
 !js
 !js/**
+!server
+!server/**

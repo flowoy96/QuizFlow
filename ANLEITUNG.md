@@ -1,6 +1,6 @@
 # Familien-Quizshow
 
-Die Seite läuft entweder direkt als Datei (`index.html`) oder über Docker (siehe [README](README.md), Adresse <http://localhost:8080>). Bleib bei einer der beiden Varianten: Jede hat ihren eigenen Speicher für Fragen und Spielstand.
+Die Seite läuft entweder direkt als Datei (`index.html`, ohne Anmeldung) oder als Server mit Pocket-ID-Anmeldung (siehe [README](README.md)). Bleib bei einer der beiden Varianten: Jede hat ihren eigenen Speicher für Fragen und Spielstand.
 
 ## Starten
 1. Fernseher per HDMI oder AirPlay anschließen. In den Mac-Einstellungen unter „Displays“ als **erweiterten** Bildschirm wählen, nicht spiegeln.

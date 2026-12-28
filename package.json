@@ -1,0 +1,9 @@
+{
+  "name": "quizflow",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Familien-Quizshow mit Anmeldung über Pocket ID",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server/server.mjs", "test": "node --test" },
+  "dependencies": { "openid-client": "^6.9.1" }
+}
