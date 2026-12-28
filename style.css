@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1440; color: #fff; font: 17px/1.45 system-ui, sans-serif; }
+button, input, select, textarea { font: inherit; border-radius: 8px; border: 1px solid #56639c; padding: 8px 14px; }
+button { background: #24317a; color: #fff; cursor: pointer; margin: 3px; }
+button:disabled { opacity: .35; cursor: default; }
+button.haupt, button.aktiv { background: #ffd45c; color: #1a1400; border-color: #ffd45c; font-weight: 700; }
+button.gut { background: #1d8a4a; }
+button.schlecht { background: #a8323e; }
+button.rot { background: #b92d3f; }
+button.tuerkis { background: #0d7d74; }
+header { padding: 10px 16px; background: #060b28; }
+#tvstatus { margin-left: 12px; opacity: .8; }
+main { max-width: 900px; margin: 0 auto; padding: 16px; }
+.box { background: #16215c; border-radius: 14px; padding: 18px; }
+.box h2 { margin-top: 0; }
+label { display: block; margin-bottom: 10px; }
+label input:not([type=file]), label textarea { display: block; width: 100%; }
+label select { margin-left: 8px; }
+.datei { display: inline-block; margin: 0 8px; }
+.zeile { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #2c3878; }
+.zeile > span:last-child { white-space: nowrap; }
+.staende { display: flex; gap: 12px; margin-bottom: 12px; }
+.stand { flex: 1; border-radius: 12px; padding: 10px; background: #16215c; border-top: 6px solid; }
+.stand span { font-size: 28px; font-weight: 800; margin: 0 8px; }
+.stand small { display: block; opacity: .8; }
+.team0 { border-color: #ff4d5e; }
+.team1 { border-color: #27d3c3; }
+.mtafel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-bottom: 12px; }
+.mtafel .kopf { text-align: center; font-weight: 700; }
+.geheim { font-size: 22px; color: #ffd45c; }
+.muhr { font-size: 44px; font-weight: 800; }
+.ergebnis { font-size: 22px; font-weight: 700; }
+
+/* Fernseher */
+body.tv { overflow: hidden; }
+#buehne { height: 100vh; display: flex; flex-direction: column; padding: 2vh 2vw; gap: 2vh; }
+#buehne h1 { margin: auto; font-size: 7vw; color: #ffd45c; text-align: center; }
+#start { position: fixed; left: 50%; bottom: 8vh; transform: translateX(-50%); font-size: 3vw; background: #ffd45c; color: #1a1400; z-index: 3; }
+.tafel { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2vh; }
+.tafel div { display: flex; align-items: center; justify-content: center; text-align: center; border-radius: 1vw; }
+.tafel .kopf { background: #24317a; font-size: 2.3vw; font-weight: 800; padding: 1vh; }
+.tafel .feld { background: linear-gradient(#ffe083, #d9a520); color: #1a1400; font-size: 5vh; font-weight: 900; }
+.tafel .feld.weg { background: #131c4e; }
+.karte { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 2vh; }
+.karte .titel { font-size: 2.6vw; color: #ffd45c; }
+.karte .text { font-size: 4.4vw; font-weight: 800; line-height: 1.2; max-width: 90vw; }
+.karte .hinweis { font-size: 3vw; }
+.karte .loesung { font-size: 4vw; font-weight: 800; background: #ffd45c; color: #1a1400; border-radius: 1vw; padding: 0 2vw; }
+.karte .banner { font-size: 2.8vw; font-weight: 800; }
+.timer { font-size: 12vh; font-weight: 900; line-height: 1; }
+.timer.knapp { color: #ff8a5c; }
+.teams { display: flex; gap: 2vw; margin-top: auto; }
+.team { flex: 1; display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 1vh 2vw; border-radius: 1vw; border: .5vh solid; }
+.team.team0 { background: #4a1330; }
+.team.team1 { background: #073f45; }
+.team.amzug { box-shadow: 0 0 3vw #ffd45c; }
+.team .name { font-size: 2.8vw; font-weight: 800; }
+.team .punkte { grid-row: span 2; font-size: 8vh; font-weight: 900; }
+.team .joker { font-size: 1.6vw; }
+.team .joker span { margin-right: 1vw; }
+.team .joker .weg { opacity: .3; text-decoration: line-through; }
+.farbe0 { color: #ff4d5e; }
+.farbe1 { color: #27d3c3; }
+#konfetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+#konfetti i { position: absolute; top: -3vh; width: .8vw; height: 1.6vw; animation: fall linear forwards; }
+@keyframes fall { to { transform: translateY(110vh) rotate(900deg); } }
+
+/* Rundengewinn */
+.team.gewinnt { position: relative; border-color: #ffd45c; animation: puls .7s ease-in-out infinite alternate; }
+.team.team0.gewinnt { background: #c22a44; }
+.team.team1.gewinnt { background: #0e8f86; }
+.team.verliert { opacity: .4; }
+.team .plus { position: absolute; top: -3.2vw; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 2.4vw; font-weight: 900; background: #ffd45c; color: #1a1400; border-radius: 3vw; padding: 0 2vw; }
+@keyframes puls { from { box-shadow: 0 0 1vw #ffd45c; } to { box-shadow: 0 0 5vw 1vw #ffd45c; } }
+#effekt { position: fixed; inset: 0; pointer-events: none; overflow: hidden; display: flex; align-items: center; justify-content: center; animation: blende 2.8s forwards; z-index: 2; }
+#effekt.nur0 { background: radial-gradient(circle, #ff4d5ecc, #0b1440ee 70%); }
+#effekt.nur1 { background: radial-gradient(circle, #27d3c3cc, #0b1440ee 70%); }
+#effekt.beide { background: radial-gradient(circle, #d9a520cc, #0b1440ee 70%); }
+#effekt .ruf { position: relative; z-index: 1; display: flex; gap: 6vw; font-size: 5vw; font-weight: 900; text-align: center; animation: plopp .5s cubic-bezier(.2,1.8,.4,1); }
+#effekt .ruf div { background: #fff; border-radius: 2vw; padding: 2vh 3vw; }
+#effekt .ruf b { display: block; font-size: 10vw; line-height: 1; color: #1a1400; }
+#effekt .ruf .farbe0 { color: #c22a44; }
+#effekt .ruf .farbe1 { color: #0d7d74; }
+#effekt i { position: absolute; left: 50%; top: 50%; width: 1vw; height: 1.8vw; animation: knall 1.6s cubic-bezier(.1,.7,.3,1) forwards; }
+@keyframes knall { to { transform: translate(var(--x), var(--y)) rotate(720deg); opacity: 0; } }
+@keyframes plopp { from { transform: scale(.2); } to { transform: scale(1); } }
+@keyframes blende { 0%, 75% { opacity: 1; } 100% { opacity: 0; } }
