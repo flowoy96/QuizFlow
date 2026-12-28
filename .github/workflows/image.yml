@@ -2,8 +2,7 @@ name: Docker-Image
 
 on:
   push:
-    # feat/ghcr-image kann raus, sobald der Branch in main ist
-    branches: [main, feat/ghcr-image]
+    branches: [main]
 
 permissions:
   contents: read
