@@ -557,6 +557,518 @@
 3|Summen|In der Weihnachtsbäckerei
 `).forEach(([s, art, begriff]) => add({ kategorie: 'aktion', schwierigkeit: Number(s), art, frage: art, loesung: begriff }));
 
+  // Dritte Erweiterung
+zeilen(`
+1|Wie nennt man ein junges Rind?|Kalb
+1|Wie nennt man eine junge Katze?|Kätzchen
+1|Welches Tier trägt sein Haus auf dem Rücken und kriecht sehr langsam?|Die Schnecke
+1|Welches Tier schläft mit dem Kopf nach unten in Höhlen?|Die Fledermaus
+1|Welcher Vogel ruft nachts „Schuhu“?|Die Eule
+1|Aus welchem Getreide wird klassisches Weißbrot gebacken?|Aus Weizen
+1|Aus welcher Pflanze gewinnt man in Deutschland den meisten Haushaltszucker?|Aus der Zuckerrübe
+1|Welche Frucht wird zu Apfelmus verarbeitet?|Der Apfel
+1|Welches Gemüse bringt einen beim Schneiden oft zum Weinen?|Die Zwiebel
+1|Aus welcher Knolle macht man Pommes frites?|Aus der Kartoffel
+1|Welche Farben hat eine Biene?|Gelb (bräunlich) und Schwarz
+1|Wie viele Finger hat eine Hand?|Fünf
+1|Mit welchem Sinnesorgan riechen wir?|Mit der Nase
+1|Welches Werkzeug benutzt man, um einen Nagel einzuschlagen?|Den Hammer
+1|Womit näht man einen Knopf an?|Mit Nadel und Faden
+1|Welches Fahrzeug fährt auf Schienen und hat eine Lokomotive?|Der Zug
+1|Welches Verkehrsmittel startet und landet auf einem Flughafen?|Das Flugzeug
+1|Wie nennt man das Haus eines Eskimos aus Schneeblöcken?|Iglu
+1|Welche Jahreszeit kommt nach dem Winter?|Der Frühling
+1|Welcher Wochentag kommt nach Mittwoch?|Donnerstag
+1|Welcher Monat hat am wenigsten Tage?|Der Februar
+1|Wie heißt der elfte Monat des Jahres?|November
+1|Welche Form hat ein Ei?|Oval
+1|Welche Märchenfigur trägt eine rote Kappe und besucht die Großmutter?|Rotkäppchen
+1|Welches Märchen handelt von einer Prinzessin, die hundert Jahre schläft?|Dornröschen
+1|In welchem Märchen lässt eine junge Frau ihr langes Haar aus einem Turm herab?|Rapunzel
+1|Welche Holzpuppe bekommt beim Lügen eine lange Nase?|Pinocchio
+1|Wie heißt die freche Biene aus der bekannten Zeichentrickserie?|Maja
+1|Welche Comicfiguren sind klein, blau und tragen weiße Mützen?|Die Schlümpfe
+1|Welche Familie in einer US-Zeichentrickserie hat gelbe Haut?|Die Simpsons
+1|Wie heißt der grüne Oger aus dem gleichnamigen Film?|Shrek
+1|Wie heißt der Löwenjunge in „Der König der Löwen“?|Simba
+1|Wie heißt der Cowboy in „Toy Story“?|Woody
+2|Wie heißt die Hauptstadt von Kroatien?|Zagreb
+2|Wie heißt die Hauptstadt von Rumänien?|Bukarest
+2|Wie heißt die Hauptstadt von Bulgarien?|Sofia
+2|Wie heißt die Hauptstadt von Serbien?|Belgrad
+2|Wie heißt die Hauptstadt der Slowakei?|Bratislava
+2|Wie heißt die Hauptstadt von Slowenien?|Ljubljana
+2|Wie heißt die Hauptstadt der Ukraine?|Kyjiw (Kiew)
+2|Wie heißt die Hauptstadt von China?|Peking
+2|Wie heißt die Hauptstadt von Indien?|Neu-Delhi
+2|Wie heißt die Hauptstadt von Thailand?|Bangkok
+2|Wie heißt die Hauptstadt von Mexiko?|Mexiko-Stadt
+2|Wie heißt die Hauptstadt von Kuba?|Havanna
+2|Wie heißt die Hauptstadt von Brandenburg?|Potsdam
+2|Wie heißt die Hauptstadt von Nordrhein-Westfalen?|Düsseldorf
+2|Wie heißt die Hauptstadt von Baden-Württemberg?|Stuttgart
+2|Welcher Fluss fließt durch Köln?|Der Rhein
+2|Welcher Fluss fließt durch Rom?|Der Tiber
+2|Welcher Fluss fließt durch Dresden?|Die Elbe
+2|Welcher Fluss fließt durch Frankfurt am Main?|Der Main
+2|An welchem Fluss liegt die Loreley?|Am Rhein
+2|Welcher See liegt zwischen Deutschland, Österreich und der Schweiz?|Der Bodensee
+2|Wie heißt der größte See, der vollständig in Deutschland liegt?|Die Müritz
+2|Welches Mittelgebirge liegt im Südwesten Deutschlands und ist für Kuckucksuhren bekannt?|Der Schwarzwald
+2|Auf welcher Insel liegt der Ort Westerland?|Auf Sylt
+2|In welchem Land liegt die Stadt Marrakesch?|In Marokko
+2|In welchem Land steht das Taj Mahal?|In Indien
+2|In welcher Stadt steht die Akropolis?|In Athen
+2|In welcher Stadt steht die Kirche Sagrada Família?|In Barcelona
+2|In welcher Stadt steht die Karlsbrücke?|In Prag
+2|In welchem Land liegt die antike Felsenstadt Petra?|In Jordanien
+2|In welchem US-Bundesstaat liegt der Grand Canyon?|In Arizona
+2|Welches Land nennt man das Land der aufgehenden Sonne?|Japan
+2|Welches Land hat ein Ahornblatt in der Flagge?|Kanada
+2|Welche Flagge zeigt ein weißes Kreuz auf rotem, quadratischem Grund?|Die Schweizer Flagge
+2|Welches skandinavische Land ist für Fjorde besonders berühmt?|Norwegen
+2|Wie heißt die große Wüste im Norden Afrikas?|Die Sahara
+2|Wie heißt der längste Fluss Südamerikas?|Der Amazonas
+2|Auf welchem Kontinent leben Kängurus in freier Wildbahn?|In Australien
+2|An welchem Pol leben Eisbären?|Am Nordpol (Arktis)
+2|Welches Tier gilt als „König der Tiere“?|Der Löwe
+2|Welches Tier kann seine Farbe wechseln und hat eine sehr lange Zunge?|Das Chamäleon
+2|Wie nennt man ein weibliches Pferd?|Stute
+2|Wie nennt man den lauten Ruf des Hirsches in der Brunft?|Das Röhren
+2|Aus welchem Material besteht das Geweih eines Hirsches?|Aus Knochen
+2|Welcher ist der größte lebende Vogel?|Der Strauß
+2|Welcher kleine Vogel kann in der Luft stehen und rückwärts fliegen?|Der Kolibri
+2|Wie heißt das Kind eines Frosches, bevor es Beine hat?|Kaulquappe
+2|Zu welcher Tiergruppe gehört der Wal?|Zu den Säugetieren
+2|Welcher Baum trägt Eicheln?|Die Eiche
+2|Welcher Nadelbaum verliert im Winter seine Nadeln?|Die Lärche
+2|Welche Blume dreht ihren Kopf in jungen Jahren mit der Sonne?|Die Sonnenblume
+2|Aus welchen Früchten wird Wein hergestellt?|Aus Weintrauben
+2|Aus welcher Frucht wird Olivenöl gepresst?|Aus der Olive
+2|Welches Gewürz gewinnt man aus den Blütenfäden einer Krokusart?|Safran
+2|Welche Hülsenfrucht ist die Basis von Hummus?|Die Kichererbse
+2|Aus welchem Land stammt das Gericht Sushi in seiner bekannten Form?|Aus Japan
+2|Aus welchem Land kommt die Paella?|Aus Spanien
+2|Aus welchem Land kommt der Feta-Käse?|Aus Griechenland
+2|Welches Gebäck aus Frankreich hat die Form einer Mondsichel?|Das Croissant
+2|Wie nennt man die italienische Nachspeise mit Löffelbiskuits, Mascarpone und Kaffee?|Tiramisu
+2|Welche Zutat lässt Hefeteig aufgehen?|Die Hefe (durch Kohlendioxid)
+2|Wie viele Sinne unterscheidet man klassisch beim Menschen?|Fünf
+2|Welcher Teil des Auges gibt ihm seine Farbe?|Die Iris
+2|Wo im Körper sitzen Hammer, Amboss und Steigbügel?|Im Ohr
+2|Welches Organ baut Alkohol hauptsächlich ab?|Die Leber
+2|Welches Mineral ist besonders wichtig für feste Knochen und Zähne?|Kalzium
+2|Welches Metall braucht der Körper für den roten Blutfarbstoff?|Eisen
+2|Wie nennt man den Übergang von flüssig zu gasförmig?|Verdampfen (Verdunsten)
+2|Wie nennt man gefrorenen Tau?|Raureif (Reif)
+2|Welches Naturereignis entsteht, wenn Sonnenlicht in Regentropfen gebrochen wird?|Der Regenbogen
+2|Womit misst man den Luftdruck?|Mit dem Barometer
+2|In welcher Einheit misst man elektrische Spannung?|In Volt
+2|In welcher Einheit misst man elektrische Leistung?|In Watt
+2|Wie nennt man Energie aus der Wärme im Erdinneren?|Geothermie (Erdwärme)
+2|Welcher Himmelskörper verursacht hauptsächlich Ebbe und Flut?|Der Mond
+2|Wie nennt man es, wenn der Mond die Sonne verdeckt?|Sonnenfinsternis
+2|Welcher Planet ist von der Sonne aus gesehen der dritte?|Die Erde
+2|Welcher Planet wird Morgen- oder Abendstern genannt?|Die Venus
+2|Wie viele Ecken hat ein Fünfeck und wie heißt es mit Fachwort?|Fünf, Pentagon
+2|Wie nennt man den Abstand von der Kreismitte zum Rand?|Radius
+2|Welche römische Zahl steht für 100?|C
+2|Welche römische Zahl steht für 1000?|M
+2|Wie viel ist ein Schock, ein altes Zählmaß?|60
+2|Wer schrieb „Emil und die Detektive“?|Erich Kästner
+2|Wer schrieb „Die unendliche Geschichte“?|Michael Ende
+2|Wer schrieb „Die kleine Hexe“?|Otfried Preußler
+2|Wer schrieb „Tom Sawyer“?|Mark Twain
+2|Wer schrieb „Die Schatzinsel“?|Robert Louis Stevenson
+2|Wer erfand den Detektiv Sherlock Holmes?|Arthur Conan Doyle
+2|Wie heißt der Assistent und Freund von Sherlock Holmes?|Dr. Watson
+2|Wer schrieb „Der kleine Prinz“?|Antoine de Saint-Exupéry
+2|Wie heißt der Kapitän in Jules Vernes „20.000 Meilen unter dem Meer“?|Kapitän Nemo
+2|Wie heißt der weiße Wal im Roman von Herman Melville?|Moby Dick
+2|Welche Autorin schuf „Die fünf Freunde“?|Enid Blyton
+2|Wer zeichnete die Bildergeschichte „Max und Moritz“?|Wilhelm Busch
+2|Wer malte „Der Schrei“?|Edvard Munch
+2|Welcher spanische Maler ist ein Mitbegründer des Kubismus?|Pablo Picasso
+2|Welches Instrument hat üblicherweise sechs Saiten und ein Schallloch?|Die Gitarre
+2|Welches Blasinstrument hat einen Zug, mit dem man die Tonhöhe verändert?|Die Posaune
+2|Aus welchem Land stammte die Band ABBA?|Aus Schweden
+2|Wer wurde als „King of Pop“ bezeichnet?|Michael Jackson
+2|Wer wurde als „King of Rock ’n’ Roll“ bezeichnet?|Elvis Presley
+2|Welche Sängerin ist als „Queen of Pop“ bekannt?|Madonna
+2|Wie heißt der Frontmann der Band Queen, der 1991 starb?|Freddie Mercury
+2|Wie heißt das Raumschiff in „Star Trek“, das Captain Kirk befehligt?|Enterprise
+2|Wie heißt der kleine grüne Jedi-Meister aus „Star Wars“?|Yoda
+2|Welcher Schauspieler spielte Forrest Gump?|Tom Hanks
+2|Wie heißt der Agent mit der Nummer 007?|James Bond
+2|In welcher Sportart kämpft man um den Davis Cup?|Im Tennis
+2|In welcher Sportart gibt es „Abschläge“, „Greens“ und „Birdies“?|Im Golf
+2|Wie heißt die höchste deutsche Fußballliga der Männer?|Bundesliga
+2|Welche Farbe hat die Karte für einen Platzverweis im Fußball?|Rot
+2|Wie nennt man einen Lauf über 42,195 Kilometer?|Marathon
+2|In welcher Sportart wird ein Puck gespielt?|Im Eishockey
+2|Welche Sportart verbindet Skilanglauf und Schießen?|Biathlon
+3|Wie heißt die Hauptstadt von Lettland?|Riga
+3|Wie heißt die Hauptstadt von Litauen?|Vilnius
+3|Wie heißt die Hauptstadt von Albanien?|Tirana
+3|Wie heißt die Hauptstadt von Chile?|Santiago de Chile
+3|Wie heißt die Hauptstadt von Kolumbien?|Bogotá
+3|Wie heißt die Hauptstadt von Vietnam?|Hanoi
+3|Wie heißt die Hauptstadt der Mongolei?|Ulaanbaatar
+3|Wie heißt die Hauptstadt von Äthiopien?|Addis Abeba
+3|Wie heißt die Hauptstadt von Saudi-Arabien?|Riad
+3|Wie heißt die Hauptstadt von Luxemburg?|Luxemburg
+3|Wie heißt die Hauptstadt von Liechtenstein?|Vaduz
+3|Wie heißt der höchste Berg Österreichs?|Der Großglockner
+3|Welcher ist der höchste Berg Afrikas?|Der Kilimandscharo
+3|Welcher Fluss fließt durch Kairo?|Der Nil
+3|Welcher Fluss fließt durch Lissabon ins Meer?|Der Tejo
+3|Zu welchem Land gehört die Insel Kreta?|Zu Griechenland
+3|Welche Meerenge trennt Asien und Nordamerika?|Die Beringstraße
+3|Welcher Kanal verbindet Atlantik und Pazifik in Mittelamerika?|Der Panamakanal
+3|In welchem Land liegt der Tafelberg bei Kapstadt?|In Südafrika
+3|Welches chemische Zeichen hat Sauerstoff?|O
+3|Welches chemische Zeichen hat Zinn?|Sn
+3|Welches chemische Zeichen hat Kalium?|K
+3|Welches chemische Zeichen hat Quecksilber?|Hg
+3|Welches Element hat die Ordnungszahl 1?|Wasserstoff
+3|Welches Edelgas füllt oft Luftballons, die schweben sollen?|Helium
+3|Wie lautet die chemische Formel von Kochsalz?|NaCl
+3|In welcher Einheit misst man die Frequenz?|In Hertz
+3|In welcher Einheit misst man die Kraft?|In Newton
+3|Wie nennt man die Wissenschaft von den Vögeln?|Ornithologie
+3|Wie nennt man die Wissenschaft von den Insekten?|Entomologie
+3|Wie heißen die kleinsten Blutgefäße?|Kapillaren
+3|Wie heißt die Körperschlagader mit Fachwort?|Aorta
+3|Welche Drüse produziert Insulin?|Die Bauchspeicheldrüse
+3|Wie heißt der kleinste Knochen im menschlichen Körper?|Der Steigbügel
+3|Wer entwickelte die erste Impfung gegen Pocken?|Edward Jenner
+3|Wer erfand das Dynamit?|Alfred Nobel
+3|Wer baute 1941 mit der Z3 einen der ersten funktionsfähigen Computer?|Konrad Zuse
+3|Wer entzifferte die ägyptischen Hieroglyphen mit Hilfe des Steins von Rosette?|Jean-François Champollion
+3|Wer umsegelte mit seiner Expedition erstmals die Erde, starb aber unterwegs?|Ferdinand Magellan
+3|Wer erreichte 1911 als Erster den Südpol?|Roald Amundsen
+3|Wer bestieg 1953 zusammen mit Tenzing Norgay als Erster den Mount Everest?|Edmund Hillary
+3|Welcher französische Kaiser verlor die Schlacht bei Waterloo?|Napoleon
+3|Welcher Kanzler wurde als „Eiserner Kanzler“ bezeichnet?|Otto von Bismarck
+3|Welcher Bundeskanzler kniete 1970 in Warschau nieder?|Willy Brandt
+3|Welche englische Königin regierte von 1837 bis 1901?|Victoria
+3|Wie hieß der erste Präsident der USA?|George Washington
+3|Wer schrieb „Die Blechtrommel“?|Günter Grass
+3|Wer schrieb „Der Prozess“?|Franz Kafka
+3|Wer schrieb „Krieg und Frieden“?|Leo Tolstoi
+3|Wer schrieb „Don Quijote“?|Miguel de Cervantes
+3|Wer schrieb „Nathan der Weise“?|Gotthold Ephraim Lessing
+3|Wer komponierte die Oper „Carmen“?|Georges Bizet
+3|Wer komponierte „Schwanensee“?|Peter Tschaikowsky
+3|Wer komponierte den „Bolero“?|Maurice Ravel
+3|Wer komponierte die „Wassermusik“?|Georg Friedrich Händel
+3|Wer malte „Das letzte Abendmahl“ an eine Klosterwand in Mailand?|Leonardo da Vinci
+3|Welcher niederländische Maler schuf „Die Nachtwache“?|Rembrandt
+3|Welche griechische Göttin ist die Göttin der Weisheit?|Athene
+3|Welcher griechische Gott ist der Herrscher der Meere?|Poseidon
+3|Wie heißt der einäugige Riese der griechischen Sage?|Zyklop
+3|Welcher Held der griechischen Sage hatte eine verwundbare Ferse?|Achilles
+3|Wie heißt der germanische Donnergott?|Thor (Donar)
+3|Wie nennt man ein Wort, das aus den umgestellten Buchstaben eines anderen besteht?|Anagramm
+1|Welches Tier liefert uns Wolle für Pullover am häufigsten?|Das Schaf
+1|Wie nennt man das Zuhause eines Vogels, in das er Eier legt?|Nest
+2|Wie heißt die Hauptstadt von Malta?|Valletta
+2|Wie heißt die Hauptstadt von Zypern?|Nikosia
+2|Wie heißt die Hauptstadt von Bremen, dem Bundesland?|Bremen
+2|Welches ist das einzige Land, das auf dem Festland an Portugal grenzt?|Spanien
+2|Wie nennt man eine Landfläche, die ganz von Wasser umgeben ist?|Insel
+2|Welches Gerät zeigt mit einer Magnetnadel nach Norden?|Der Kompass
+2|Wie heißt die Zahl unter dem Bruchstrich?|Nenner
+2|Wie heißt die Zahl über dem Bruchstrich?|Zähler
+3|Wie heißt die Hauptstadt von Nepal?|Kathmandu
+3|Wie heißt die Hauptstadt von Ecuador?|Quito
+`).forEach(([s, frage, loesung]) => add({ kategorie: 'wissen', schwierigkeit: Number(s), frage, loesung }));
+zeilen(`
+1|Wie viele Beine haben fünf Stühle mit je vier Beinen und drei Hocker mit je drei Beinen zusammen?|29
+1|Wie viele Räder haben vier Autos und fünf Fahrräder zusammen, ohne Ersatzräder?|26
+1|Wie viele Stunden haben drei volle Tage?|72 Stunden
+1|Wie viele Minuten hat eine Schulstunde in Deutschland üblicherweise?|45 Minuten
+1|Wie viele Sekunden hat eine Viertelstunde?|900
+1|Wie viele Monate sind sechs Jahre?|72
+1|Wie viele Eier sind fünf Dutzend?|60
+1|Wie viele Zentimeter sind zweieinhalb Meter?|250
+1|Wie viele Gramm sind ein Pfund?|500
+1|Wie viele Liter sind ein Hektoliter?|100
+1|Am ersten Advent brennt eine Kerze, am zweiten zwei und so weiter. Wie viele sind das an allen vier Sonntagen zusammengezählt?|10
+1|Wie viele Flügel haben drei Schmetterlinge zusammen?|12
+1|Wie viele Beine haben zwei Kamele, drei Strauße und eine Spinne zusammen?|22
+1|Wie viele Ecken haben drei Dreiecke und zwei Quadrate zusammen?|17
+1|Wie viele Kanten hat ein Würfel?|12
+1|Wie viele Ecken hat ein Würfel?|8
+1|Wie viele Zacken hat ein Schneekristall typischerweise?|6
+1|Wie viele Farben zählt man klassisch im Regenbogen?|7
+2|Wie viele Karten hat ein Rommé-Spiel mit zwei Blättern und sechs Jokern?|110
+2|Wie viele Steine hat jede Person zu Beginn beim Backgammon?|15
+2|Wie viele Kegel stehen beim Kegeln?|9
+2|Wie viele Pins stehen beim Bowling?|10
+2|Wie viele Zahlen kann man bei „6 aus 49“ auf einem Tippfeld ankreuzen?|6
+2|Wie viele Felder hat ein Mensch-ärgere-dich-nicht-Spielbrett auf der Laufbahn?|40
+2|Wie viele Straßen (Grundstücke mit Farbe, ohne Bahnhöfe und Werke) gibt es beim klassischen Monopoly?|22
+2|Wie viele Buchstaben hat das griechische Alphabet?|24
+2|Aus wie vielen Punkten besteht das Grundraster der Brailleschrift?|6
+2|Wie viele Saiten hat eine klassische Konzertharfe ungefähr?|etwa 47
+2|Wie viele Musiker spielen in einem Streichquartett?|4
+2|Wie viele Linien hat ein Notensystem?|5
+2|Wie viele Spieler eines Basketballteams stehen auf dem Feld?|5
+2|Wie viele Spieler hat eine Mannschaft beim Feldhockey auf dem Platz?|11
+2|Wie viele Minuten dauert ein Eishockeyspiel regulär?|60 Minuten
+2|Wie viele Minuten dauert ein Handballspiel der Erwachsenen regulär?|60 Minuten
+2|Wie weit ist der Elfmeterpunkt von der Torlinie entfernt, in Metern?|etwa 11 Meter
+2|Wie hoch ist ein Fußballtor, in Metern?|2,44 Meter
+2|Wie hoch hängt das Netz beim Volleyball der Männer, in Metern?|2,43 Meter
+2|Wie lang ist eine Runde auf einer Leichtathletik-Laufbahn, in Metern?|400 Meter
+2|Wie viele Disziplinen hat der Zehnkampf?|10
+2|Wie viele Disziplinen hat der Triathlon?|3
+2|Alle wie viele Jahre finden Olympische Sommerspiele statt?|4
+2|In welchem Jahr war das Reaktorunglück von Tschernobyl?|1986
+2|In welchem Jahr starb Johann Sebastian Bach?|1750
+2|In welchem Jahr wurde Wolfgang Amadeus Mozart geboren?|1756
+2|In welchem Jahr wurde Ludwig van Beethoven geboren?|1770
+2|In welchem Jahr wurde Johann Wolfgang von Goethe geboren?|1749
+2|In welchem Jahr wurde Albert Einstein geboren?|1879
+2|In welchem Jahr kam der VW-Käfer zum letzten Mal in Mexiko vom Band?|2003
+2|In welchem Jahr wurde Google gegründet?|1998
+2|In welchem Jahr ging Wikipedia online?|2001
+2|In welchem Jahr erschien der erste „Star Wars“-Film in den USA?|1977
+2|In welchem Jahr wurde der erste Teil von „Toy Story“ veröffentlicht?|1995
+2|In welchem Jahr fand die erste Fußball-Weltmeisterschaft statt?|1930
+2|In welchem Jahr wurde Elizabeth II. Königin?|1952
+2|Wie viele Stockwerke hat das Empire State Building?|102
+2|Wie viele Zähne hat ein erwachsener Hund üblicherweise?|42
+2|Wie viele Tage ist eine Hauskatze ungefähr trächtig?|etwa 63 bis 67 Tage
+2|Wie viele Monate ist eine Elefantenkuh ungefähr trächtig?|etwa 22 Monate
+2|Wie schnell kann ein Gepard ungefähr laufen, in km/h?|etwa 100 bis 110 km/h
+2|Wie groß kann eine Giraffe werden, in Metern?|bis etwa 5,5 bis 6 Meter
+2|Wie lang kann ein Blauwal ungefähr werden, in Metern?|etwa 30 Meter
+2|Wie oft schlägt das Herz eines Erwachsenen in Ruhe pro Minute ungefähr?|etwa 60 bis 80 Mal
+2|Wie hoch ist die normale Körpertemperatur des Menschen, in Grad?|etwa 37 Grad
+2|Bei wie viel Grad Fahrenheit gefriert Wasser?|32 Grad Fahrenheit
+3|Wie viele Stufen hat die Spanische Treppe in Rom?|etwa 135
+3|Wie hoch ist der Schiefe Turm von Pisa ungefähr, in Metern?|etwa 56 Meter
+3|Wie hoch ist der Big-Ben-Turm in London, in Metern?|etwa 96 Meter
+3|Wie hoch ist die Cheops-Pyramide heute ungefähr, in Metern?|etwa 138 Meter
+3|Wie hoch ist der Stuttgarter Fernsehturm, in Metern?|etwa 217 Meter
+3|Wie hoch ist der Watzmann, in Metern?|etwa 2.713 Meter
+3|Wie hoch ist der Ätna ungefähr, in Metern?|etwa 3.350 Meter
+3|Wie lang ist der Nil, in Kilometern?|etwa 6.650 Kilometer
+3|Wie lang ist der Main, in Kilometern?|etwa 527 Kilometer
+3|Wie lang ist die Weser, in Kilometern?|etwa 450 Kilometer
+3|Wie lang ist der Gotthard-Basistunnel, in Kilometern?|etwa 57 Kilometer
+3|Wie groß ist die Fläche des Bodensees, in Quadratkilometern?|etwa 536 Quadratkilometer
+3|Wie alt ist das Universum ungefähr, in Milliarden Jahren?|etwa 13,8 Milliarden Jahre
+3|Wie alt ist die Erde ungefähr, in Milliarden Jahren?|etwa 4,5 Milliarden Jahre
+3|Wie viele Jahre braucht der Jupiter für eine Runde um die Sonne?|etwa 12 Jahre
+3|Wie viele Jahre braucht der Halleysche Komet für einen Umlauf?|etwa 76 Jahre
+3|Wie heiß ist die Oberfläche der Sonne ungefähr, in Grad Celsius?|etwa 5.500 Grad
+3|In welchem Jahr wurde Rom der Sage nach gegründet?|753 vor Christus
+3|In welchem Jahr wurde Karl der Große zum Kaiser gekrönt?|800
+3|In welchem Jahr endete der Dreißigjährige Krieg?|1648
+3|In welchem Jahr wurde das Deutsche Kaiserreich gegründet?|1871
+3|Wie viele Tasten hat eine Standard-Computertastatur in Deutschland ungefähr?|etwa 105
+3|Wie viele Länder sind Mitglied der Vereinten Nationen?|193
+3|Wie viele Knochen hat ein neugeborenes Baby ungefähr?|etwa 300
+1|Wie viele Beine haben vier Hühner und drei Hasen zusammen?|20
+1|Wie viele Tage haben zwei normale Jahre zusammen?|730
+1|Wie viele Finger haben sechs Paar Handschuhe zusammen?|60
+1|Wie viele Minuten sind zweieinhalb Stunden?|150
+1|Wie viele Seiten haben vier Würfel zusammen?|24
+1|Wie viele Stück sind ein halbes Dutzend plus ein Dutzend?|18
+2|Wie viele Bundesstaaten hat Australien?|6
+2|Wie viele Meter sind eine Seemeile?|1.852 Meter
+2|In welchem Jahr wurde die Volljährigkeit in Westdeutschland auf 18 gesenkt?|1975
+2|In welchem Jahr wurden in Deutschland die fünfstelligen Postleitzahlen eingeführt?|1993
+3|In welchem Jahr durften Frauen in Deutschland erstmals reichsweit wählen?|1919
+3|In welchem Jahr wurde das Penicillin entdeckt?|1928
+`).forEach(([s, frage, loesung]) => add({ kategorie: 'schaetzen', schwierigkeit: Number(s), frage, loesung }));
+zeilen(`
+1|Welche Farbe haben die Nadeln eines Tannenbaums?|Grün
+1|Womit schmückt man die Spitze des Weihnachtsbaums häufig?|Mit einem Stern oder Engel
+1|Was hängen Kinder in englischsprachigen Ländern für Geschenke am Kamin auf?|Strümpfe
+1|Wo wohnt der Weihnachtsmann der Sage nach?|Am Nordpol
+1|Wie heißt das Fest, das am 25. Dezember gefeiert wird?|Weihnachten
+1|Welches Gebäck wird oft als Haus mit Süßigkeiten gebaut?|Das Lebkuchenhaus
+1|Welche Nuss knackt man traditionell häufig mit dem Nussknacker?|Die Walnuss
+1|Welches Getränk wird auf Weihnachtsmärkten heiß und gewürzt aus Rotwein ausgeschenkt?|Glühwein
+1|Womit stößt man um Mitternacht an Silvester traditionell an?|Mit Sekt
+1|Was wünscht man sich zum Jahreswechsel mit den Worten „Guten …“?|Rutsch
+1|Welcher Handwerker in Schwarz gilt als Glücksbringer?|Der Schornsteinfeger
+1|Welches Eisen, das man Pferden anpasst, gilt als Glücksbringer?|Das Hufeisen
+2|An welchem Datum ist Heiligabend?|Am 24. Dezember
+2|Am wievielten Dezember ist Nikolaustag?|Am 6. Dezember
+2|Aus welcher Stadt stammte der historische Bischof Nikolaus?|Aus Myra
+2|Wie heißt die Mutter Jesu in der Weihnachtsgeschichte?|Maria
+2|Wie heißt der Mann an Marias Seite?|Josef
+2|Aus welcher Stadt reisten Maria und Josef nach Bethlehem?|Aus Nazareth
+2|Welcher Kaiser ließ laut Lukas-Evangelium die Volkszählung durchführen?|Kaiser Augustus
+2|Wie hieß der Engel, der Maria die Geburt ankündigte?|Gabriel
+2|Welcher König fürchtete das neugeborene Kind?|Herodes
+2|Welche zwei Tiere stehen traditionell an der Krippe?|Ochse und Esel
+2|Wie heißt die Kirchenfeier am späten Heiligabend?|Christmette
+2|An welchem Tag endet traditionell die Weihnachtszeit mit Mariä Lichtmess?|Am 2. Februar
+2|Wie nennt man den Sonntag, an dem die zweite Adventskerze brennt?|Zweiter Advent
+2|Welches Lied beginnt mit „Alle Jahre wieder kommt das …“?|Christuskind
+2|Wie geht es weiter: „O du fröhliche, o du …“?|selige
+2|Welche Jahreszeit besingt „Schneeflöckchen, Weißröckchen“?|Den Winter
+2|Welcher Kohl wird in Norddeutschland im Winter gern zu Kassler und Pinkel gegessen?|Grünkohl
+2|Welches Geflügel ist der klassische Weihnachtsbraten in Deutschland?|Die Gans
+2|Welche Süßspeise aus Mandeln und Zucker formt man gern zu Kartoffeln?|Marzipan
+2|Welches Frankfurter Weihnachtsgebäck besteht aus Marzipan und Mandeln?|Bethmännchen
+2|Wie heißt das sternförmige Gebäck mit Zimt und Eiweißglasur?|Zimtstern
+2|Aus welcher Region kommen die berühmten Holzfiguren wie Räuchermännchen und Schwibbögen?|Aus dem Erzgebirge
+2|Wie heißt der beleuchtete Holzbogen, den man ins Fenster stellt?|Schwibbogen
+2|Wie heißt das Holzgestell mit Flügelrad, das sich durch Kerzenwärme dreht?|Weihnachtspyramide
+2|In welchem Filmklassiker zeigt ein Engel George Bailey am Heiligabend, was sein Leben wert ist?|Ist das Leben nicht schön?
+2|In welcher US-Stadt irrt Kevin in „Kevin – Allein in …“ umher?|New York
+2|Wie heißt der animierte Film, in dem ein Junge mit einem Zug zum Nordpol fährt?|Der Polarexpress
+2|In welchem Land ist die Piñata zur Weihnachtszeit besonders verbreitet?|In Mexiko
+2|In welchem Land kommt an Weihnachten oft ein Festessen mit frittiertem Hähnchen auf den Tisch?|In Japan
+2|In welchem Land bringt das „Julebukking“ verkleidete Besucher an die Türen?|In Norwegen
+2|Wie heißt das schwedische Lichterfest am 13. Dezember?|Luciafest
+2|In welchem Land isst man an Silvester zwölf Trauben zu den Glockenschlägen?|In Spanien
+2|Wer läutet in Österreich traditionell am Heiligabend zur Bescherung?|Das Christkind
+3|In welchem Jahr wurde „Stille Nacht“ erstmals aufgeführt?|1818
+3|In welchem Ort wurde „Stille Nacht“ erstmals gesungen?|In Oberndorf bei Salzburg
+3|Welcher Theologe gilt als Erfinder des Adventskranzes?|Johann Hinrich Wichern
+3|Wer schrieb den Text von „O Tannenbaum“ in der heute bekannten Fassung?|Ernst Anschütz
+3|Welcher Reformator soll das Christkind als Gabenbringer gefördert haben?|Martin Luther
+3|Wer schrieb den Text zu „Vom Himmel hoch, da komm ich her“?|Martin Luther
+3|Welcher Komponist schrieb das Oratorium „Der Messias“?|Georg Friedrich Händel
+3|Von welchem Sänger stammt der Klassiker „White Christmas“ als berühmteste Aufnahme?|Bing Crosby
+3|Wer schrieb Musik und Text von „White Christmas“?|Irving Berlin
+3|Von welchem Sänger stammt „Driving Home for Christmas“?|Chris Rea
+3|Welche Sängerin machte „Rockin’ Around the Christmas Tree“ bekannt?|Brenda Lee
+3|Aus welchem Land stammt der Brauch der Christmas Cracker?|Aus Großbritannien
+`).forEach(([s, frage, loesung]) => add({ kategorie: 'weihnachten', schwierigkeit: Number(s), frage, loesung }));
+zeilen(`
+1|Wie viele Teller stehen gerade auf dem Tisch?|nachzählen
+1|Wie viele Gabeln liegen gerade auf dem Tisch?|nachzählen
+1|Wie viele Personen im Raum haben blaue Augen?|nachsehen
+1|Wie viele Menschen am Tisch tragen etwas Rotes?|nachsehen
+1|Wie viele Lampen gibt es in diesem Raum?|nachzählen
+1|Wie viele Stofftiere gibt es in der Wohnung?|nachzählen
+1|Wie viele Flaschen stehen gerade im Kühlschrank?|nachzählen
+1|Wie viele Eier sind gerade im Kühlschrank?|nachzählen
+1|Wie viele Uhren hängen oder stehen in der Wohnung?|nachzählen
+1|Wie viele Mützen liegen gerade an der Garderobe?|nachzählen
+2|Wie viele Tassen stehen im Küchenschrank?|nachzählen
+2|Wie viele Fotos oder Bilder hängen an den Wänden dieses Raums?|nachzählen
+2|Wie viele Treppenstufen führen zur Wohnungstür?|nachzählen
+2|Wie viele Fernbedienungen gibt es in diesem Haushalt?|zusammensuchen und zählen
+2|Wie viele Zimmerpflanzen gibt es in der Wohnung?|nachzählen
+2|Wie viele Lichtschalter gibt es in diesem Raum und im Flur?|nachzählen
+2|Wie viele Taschentücher sind noch in der angebrochenen Packung der Moderation?|nachzählen
+2|Wie viele Reißverschlüsse tragen alle am Tisch zusammen?|nachzählen
+2|Wie viele Monate liegen zwischen dem frühesten und dem spätesten Geburtstag im Kalenderjahr am Tisch?|reihum fragen
+2|Wie viele Menschen am Tisch haben im ersten Halbjahr Geburtstag?|reihum fragen
+3|Wie viele Zentimeter Umfang hat der Kopf der größten Person am Tisch?|nachmessen
+3|Wie viele Sekunden kann die jüngste Person auf einem Bein stehen (höchstens 60)?|stoppen
+3|Wie viele Schritte braucht die kleinste Person einmal quer durchs Wohnzimmer?|abschreiten
+3|Wie viele Zentimeter hoch ist die Zimmertür?|nachmessen
+3|Wie viele Apps hat die älteste Person am Tisch auf dem Handy?|nachsehen (ohne Handy zählt 0)
+3|Wie viele Gramm wiegt eine volle Schüssel vom Tisch?|wiegen
+3|Wie viele Haustiere hatten alle am Tisch insgesamt schon im Leben?|reihum fragen und addieren
+3|Wie viele Umzüge haben alle am Tisch zusammen hinter sich?|reihum fragen und addieren
+3|Wie viele Länder hat die weitgereisteste Person am Tisch besucht?|reihum fragen
+3|Wie viele Jahre kennen sich die zwei Personen am Tisch, die sich am längsten kennen?|nachfragen
+`).forEach(([s, frage, loesung]) => add({ kategorie: 'famschaetz', schwierigkeit: Number(s), frage, loesung }));
+zeilen(`
+1|Pantomime|Hund Gassi führen
+1|Pantomime|Kochen
+1|Pantomime|Schwimmen
+1|Pantomime|Telefonieren
+1|Pantomime|Fußball spielen
+1|Pantomime|Frosch
+1|Pantomime|Schlafen und schnarchen
+1|Pantomime|Luftballon aufpusten
+1|Pantomime|Regenschirm im Sturm
+1|Pantomime|Affe
+2|Pantomime|Bogenschießen
+2|Pantomime|Kamel reiten
+2|Pantomime|Kofferpacken
+2|Pantomime|Zelt aufbauen
+2|Pantomime|Spaghetti essen
+2|Pantomime|Dirigent
+2|Pantomime|Friseur
+2|Pantomime|Rodeln
+2|Pantomime|Sektkorken knallen lassen
+2|Pantomime|Tapezieren
+2|Pantomime|Staubsaugen
+2|Pantomime|Schlange stehen an der Kasse
+3|Pantomime|Mit vollem Tablett stolpern
+3|Pantomime|Parkplatz suchen
+3|Pantomime|IKEA-Regal aufbauen
+3|Pantomime|Heimlich naschen
+3|Pantomime|Selfie mit der ganzen Familie
+3|Pantomime|Seiltänzer
+3|Pantomime|Zahnarztbesuch
+3|Pantomime|Passwort vergessen
+1|Zeichnen|Haus
+1|Zeichnen|Baum
+1|Zeichnen|Sonne
+1|Zeichnen|Katze
+1|Zeichnen|Auto
+1|Zeichnen|Fisch
+1|Zeichnen|Blume
+1|Zeichnen|Regenschirm
+1|Zeichnen|Schmetterling
+1|Zeichnen|Eistüte
+2|Zeichnen|Vulkan
+2|Zeichnen|Windmühle
+2|Zeichnen|Ritterburg
+2|Zeichnen|Heißluftballon
+2|Zeichnen|Schildkröte
+2|Zeichnen|Zahnbürste
+2|Zeichnen|Wunderkerze
+2|Zeichnen|Christstollen
+2|Zeichnen|Zauberer
+2|Zeichnen|Krake
+2|Zeichnen|Rakete
+2|Zeichnen|Sanduhr
+3|Zeichnen|Jahreswechsel
+3|Zeichnen|Muskelkater
+3|Zeichnen|Geduld
+3|Zeichnen|Heimweh
+3|Zeichnen|Stromausfall
+3|Zeichnen|Überraschung
+3|Zeichnen|Familienfeier
+3|Zeichnen|Diät
+1|Summen|Stille Nacht
+1|Summen|Fuchs, du hast die Gans gestohlen
+1|Summen|Summ, summ, summ
+1|Summen|Bruder Jakob
+1|Summen|Laterne, Laterne
+1|Summen|Alle Vögel sind schon da
+1|Summen|Ein Männlein steht im Walde
+1|Summen|Old MacDonald hat eine Farm
+1|Summen|Kuckuck, Kuckuck, ruft’s aus dem Wald
+1|Summen|Twinkle, Twinkle, Little Star
+2|Summen|O du fröhliche
+2|Summen|Süßer die Glocken nie klingen
+2|Summen|Vom Himmel hoch, da komm ich her
+2|Summen|Am Weihnachtsbaume die Lichter brennen
+2|Summen|Joy to the World
+2|Summen|Rudolph the Red-Nosed Reindeer
+2|Summen|Das Wandern ist des Müllers Lust
+2|Summen|Hoch auf dem gelben Wagen
+2|Summen|Auld Lang Syne
+2|Summen|Atemlos durch die Nacht
+2|Summen|Yellow Submarine
+3|Summen|Tochter Zion
+3|Summen|Maria durch ein Dornwald ging
+3|Summen|Thema aus „Star Wars“
+3|Summen|Thema aus „James Bond“
+3|Summen|An der schönen blauen Donau
+3|Summen|Für Elise
+3|Summen|Eine kleine Nachtmusik
+3|Summen|We Are the Champions
+3|Summen|Dancing Queen
+`).forEach(([s, art, begriff]) => add({ kategorie: 'aktion', schwierigkeit: Number(s), art, frage: art, loesung: begriff }));
+
   root.STARTPAKET = fragen;
   if (typeof module !== 'undefined') module.exports = fragen;
 })(typeof window !== 'undefined' ? window : globalThis);
